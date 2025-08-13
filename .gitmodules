@@ -1,0 +1,6 @@
+[submodule "DataFlow"]
+	path = DataFlow
+	url = https://github.com/OpenDCAI/DataFlow.git
+[submodule "dataflow_qa"]
+	path = dataflow_qa
+	url = https://github.com/Sonnet1219/dataflow_qa.git
