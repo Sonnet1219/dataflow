@@ -1,0 +1,13 @@
+prefix=/Users/liujt/Desktop/dataflow/.conda
+exec_prefix=/Users/liujt/Desktop/dataflow/.conda
+libdir=/Users/liujt/Desktop/dataflow/.conda/lib
+sharedlibdir=/Users/liujt/Desktop/dataflow/.conda/lib
+includedir=/Users/liujt/Desktop/dataflow/.conda/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
