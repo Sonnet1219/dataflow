@@ -1,0 +1,10 @@
+AS 1668.1:2015 - Fire and Smoke Control in Buildings
+What are the fundamental objectives of mechanical smoke control systems as defined in AS 1668.1:2015, and how do they differ from general ventilation requirements?
+Explain the zone pressurization system concept and specify the minimum pressure differential requirements between protected and non-protected zones.
+What are the design criteria for hot layer smoke control systems in large interconnected volumes, including smoke reservoir depth and exhaust fan sizing?
+How does the standard address fire protection of openings in fire-resistant elements when penetrated by air-handling ductwork?
+What are the specific requirements for kitchen exhaust hood systems in commercial applications, including capture velocities and fire suppression integration?
+Describe the testing and commissioning procedures required for smoke control systems, including acceptable performance criteria.
+What provisions does AS 1668.1:2015 make for lift shaft pressurization systems, and when are these systems mandatory?
+How are air purge systems designed and implemented for fire-isolated exits, and what activation methods are acceptable?
+What reliability requirements apply to smoke control system components, and how should redundancy be incorporated into critical systems?
